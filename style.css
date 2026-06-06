@@ -1,0 +1,291 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* BODY */
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(
+        135deg,
+        #667eea 0%,
+        #764ba2 30%,
+        #f093fb 65%,
+        #4facfe 100%
+    );
+    min-height:100vh;
+    color:#333;
+}
+
+/* NAVBAR */
+.navbar{
+    background:linear-gradient(
+        90deg,
+        #7c3aed,
+        #ec4899
+    ) !important;
+    box-shadow:0 4px 20px rgba(0,0,0,.15);
+}
+
+.navbar-brand{
+    color:white !important;
+    font-size:26px;
+    font-weight:700;
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    padding:70px 20px;
+    color:white;
+}
+
+.hero h1{
+    font-size:42px;
+    font-weight:700;
+}
+
+.hero p{
+    font-size:18px;
+    opacity:.9;
+}
+
+/* CARD */
+.card{
+    border:none;
+    border-radius:20px;
+    background:rgba(255,255,255,.95);
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+}
+
+/* DASHBOARD */
+.dashboard-card{
+    padding:25px;
+    color:white;
+    text-align:center;
+    border-radius:20px;
+    transition:.3s;
+}
+
+.dashboard-card:hover{
+    transform:translateY(-5px);
+}
+
+.row .col-md-4:nth-child(1) .dashboard-card{
+    background:linear-gradient(135deg,#3b82f6,#06b6d4);
+}
+
+.row .col-md-4:nth-child(2) .dashboard-card{
+    background:linear-gradient(135deg,#ef4444,#f97316);
+}
+
+.row .col-md-4:nth-child(3) .dashboard-card{
+    background:linear-gradient(135deg,#22c55e,#14b8a6);
+}
+
+.dashboard-card h6{
+    font-size:15px;
+}
+
+.dashboard-card h3{
+    font-size:34px;
+    font-weight:700;
+}
+
+/* FORM */
+.form-control,
+.form-select{
+    border-radius:12px;
+    padding:12px;
+    border:1px solid #ddd;
+}
+
+.form-control:focus,
+.form-select:focus{
+    border-color:#7c3aed;
+    box-shadow:0 0 10px rgba(124,58,237,.25);
+}
+
+/* BUTTONS */
+.btn-primary{
+    background:linear-gradient(
+        135deg,
+        #7c3aed,
+        #ec4899
+    );
+    border:none;
+    border-radius:12px;
+    font-weight:600;
+}
+
+.btn-primary:hover{
+    background:linear-gradient(
+        135deg,
+        #6d28d9,
+        #db2777
+    );
+}
+
+.btn-success{
+    border:none;
+    border-radius:10px;
+}
+
+.btn-danger{
+    border:none;
+    border-radius:10px;
+}
+
+/* ROOM STATUS SECTION */
+#roomList{
+    height:420px;
+    overflow-y:auto;
+    overflow-x:hidden;
+    padding-right:5px;
+}
+
+/* ROOM CARD */
+.room-card{
+    background:white;
+    border-radius:15px;
+    padding:12px;
+    text-align:center;
+    margin-bottom:10px;
+    border:2px solid #f1f5f9;
+    transition:.3s;
+}
+
+.room-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+}
+
+.room-card h6{
+    color:#7c3aed;
+    font-weight:700;
+    margin-bottom:5px;
+}
+
+.room-card small{
+    display:block;
+    margin-bottom:8px;
+}
+
+/* ROOM STATUS COLORS */
+.available{
+    color:#22c55e;
+    font-weight:700;
+}
+
+.booked{
+    color:#ef4444;
+    font-weight:700;
+}
+
+/* TABLE */
+.table{
+    margin-bottom:0;
+}
+
+.table thead{
+    background:linear-gradient(
+        90deg,
+        #7c3aed,
+        #ec4899
+    );
+    color:white;
+}
+
+.table th{
+    border:none;
+}
+
+.table td{
+    vertical-align:middle;
+}
+
+.table-hover tbody tr:hover{
+    background:rgba(124,58,237,.08);
+}
+
+/* SEARCH BOX */
+#searchCustomer{
+    border-radius:12px;
+}
+
+/* REVENUE */
+#totalRevenue{
+    font-size:42px;
+    font-weight:700;
+    color:#22c55e;
+}
+
+/* SCROLLBAR */
+#roomList::-webkit-scrollbar{
+    width:8px;
+}
+
+#roomList::-webkit-scrollbar-track{
+    background:#f1f1f1;
+    border-radius:20px;
+}
+
+#roomList::-webkit-scrollbar-thumb{
+    background:linear-gradient(
+        180deg,
+        #7c3aed,
+        #ec4899
+    );
+    border-radius:20px;
+}
+
+/* PAGE SCROLLBAR */
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#7c3aed;
+    border-radius:20px;
+}
+
+/* ANIMATION */
+.card,
+.room-card,
+.dashboard-card{
+    animation:fadeIn .4s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(15px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* MOBILE */
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:30px;
+    }
+
+    .hero p{
+        font-size:15px;
+    }
+
+    .dashboard-card{
+        margin-bottom:15px;
+    }
+
+    #searchCustomer{
+        width:100% !important;
+        margin-top:10px;
+    }
+
+    #roomList{
+        height:350px;
+    }
+}
